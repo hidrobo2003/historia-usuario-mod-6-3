@@ -1,0 +1,11 @@
+/.idea
+/Firmeza/obj
+/Firmeza/bin
+/Firmeza/appsettings.json
+
+/Firmeza.Api/bin
+/Firmeza.Api/obj
+/Firmeza.Api/appsettings.json
+
+/Firmeza.Tests/bin
+/Firmeza.Tests/obj
